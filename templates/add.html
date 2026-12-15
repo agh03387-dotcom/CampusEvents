@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+  <div class="card">
+    <h2>Add New Event</h2>
+    <form method="post">
+      <label>Title</label>
+      <input name="title" required>
+      <label>Club</label>
+      <input name="club" required>
+      <label>Date</label>
+      <input name="event_date" type="date" min="{{ today }}" required>
+      <label>Location</label>
+      <input name="location" required>
+      <label>Seats</label>
+      <input name="seats" type="number" min="1" required>
+      <button>Save Event</button>
+    </form>
+  </div>
+{% endblock %}

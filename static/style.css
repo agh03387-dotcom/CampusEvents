@@ -1,0 +1,8 @@
+body { font-family: Segoe UI, Arial, sans-serif; margin: 0; background: #f3f5f9; color: #1d2433; }
+nav { background: #1f3a5f; padding: 14px 24px; }
+nav a { color: #fff; text-decoration: none; margin-right: 20px; font-weight: 600; }
+main { max-width: 860px; margin: 24px auto; padding: 0 16px; }
+.card { background: #fff; border-radius: 10px; padding: 18px; margin-bottom: 14px; box-shadow: 0 1px 4px #0002; }
+input { width: 100%; box-sizing: border-box; padding: 9px; margin: 5px 0 12px; border: 1px solid #bbc; border-radius: 6px; }
+button, .btn { background: #1f7a5c; color: #fff; border: 0; border-radius: 6px; padding: 9px 18px; text-decoration: none; cursor: pointer; }
+.msg { background: #fff3cd; padding: 12px; border-radius: 6px; margin-bottom: 14px; }

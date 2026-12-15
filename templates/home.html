@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 style="text-align:center">CampusEvents</h1>
+  {% for event in events %}
+    <div class="card">
+      <h3>{{ event.title }}</h3>
+      <p>{{ event.club }} | {{ event.event_date }} | {{ event.location }}</p>
+      <p>Seats left: <b>{{ event.seats_left }}</b> / {{ event.seats }}</p>
+      {% if event.seats_left > 0 %}
+        <a class="btn" href="{{ url_for('register', event_id=event.id) }}">Register</a>
+      {% else %}
+        <b>Full</b>
+      {% endif %}
+    </div>
+  {% else %}
+    <p>No upcoming events.</p>
+  {% endfor %}
+{% endblock %}
